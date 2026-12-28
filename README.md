@@ -18,7 +18,7 @@ Branch / Department: AIML / First Year (Division F)
 
 Academic Year: 2026-2027
 
-GitHub: https://github.com/YOUR-USERNAME/PPS-Self-Learning
+GitHub: https://github.com/anjalirajesh20080-wq/PPS-Self-Learning
 
 
 📁 Repository Structure
